@@ -1,0 +1,58 @@
+import type { ProjectItem } from "@/types";
+
+export const projects: ProjectItem[] = [
+  {
+    id: "villa-tagamoa",
+    title: { en: "Tagamoa Villa Cooling", ar: "تبريد فيلا التجمع" },
+    category: { en: "Residential · Split units", ar: "سكني · سبليت" },
+    location: { en: "New Cairo", ar: "القاهرة الجديدة" },
+    image: "villa-1",
+    tempBefore: 34,
+    tempAfter: 22,
+  },
+  {
+    id: "office-tower",
+    title: { en: "Downtown Office Tower", ar: "برج مكاتب وسط البلد" },
+    category: { en: "Commercial · VRF system", ar: "تجاري · نظام VRF" },
+    location: { en: "Cairo", ar: "القاهرة" },
+    image: "office-1",
+    tempBefore: 33,
+    tempAfter: 23,
+  },
+  {
+    id: "retail-mall",
+    title: { en: "Retail Store Chain", ar: "سلسلة محلات تجزئة" },
+    category: { en: "Commercial · Central AC", ar: "تجاري · تكييف مركزي" },
+    location: { en: "Giza", ar: "الجيزة" },
+    image: "retail-1",
+    tempBefore: 35,
+    tempAfter: 21,
+  },
+  {
+    id: "apartment-maadi",
+    title: { en: "Maadi Apartment Retrofit", ar: "تحديث تكييف شقة المعادي" },
+    category: { en: "Residential · Duct cleaning", ar: "سكني · تنظيف مجاري هواء" },
+    location: { en: "Maadi", ar: "المعادي" },
+    image: "apartment-1",
+    tempBefore: 32,
+    tempAfter: 22,
+  },
+  {
+    id: "factory-line",
+    title: { en: "Production Line Cooling", ar: "تبريد خط إنتاج" },
+    category: { en: "Industrial · Chiller system", ar: "صناعي · نظام شيلر" },
+    location: { en: "10th of Ramadan City", ar: "مدينة العاشر من رمضان" },
+    image: "factory-1",
+    tempBefore: 38,
+    tempAfter: 24,
+  },
+  {
+    id: "clinic-suite",
+    title: { en: "Medical Clinic Suite", ar: "عيادة طبية متكاملة" },
+    category: { en: "Commercial · Precision cooling", ar: "تجاري · تبريد دقيق" },
+    location: { en: "Nasr City", ar: "مدينة نصر" },
+    image: "clinic-1",
+    tempBefore: 31,
+    tempAfter: 20,
+  },
+];

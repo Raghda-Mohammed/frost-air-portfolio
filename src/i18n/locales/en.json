@@ -1,0 +1,115 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "contact": "Contact",
+    "getQuote": "Get a Quote"
+  },
+  "hero": {
+    "eyebrow": "Licensed HVAC contractor",
+    "title": "Cooling engineered to last, comfort you can feel.",
+    "subtitle": "Frost Air installs, maintains, and optimizes air conditioning systems for homes and businesses — with real technicians and real warranties.",
+    "ctaPrimary": "Request a free visit",
+    "ctaSecondary": "View our work",
+    "roomTemp": "Room temperature",
+    "targetTemp": "Target temperature"
+  },
+  "stats": {
+    "title": "Numbers that keep us accountable"
+  },
+  "services": {
+    "eyebrow": "What we do",
+    "title": "Full-spectrum cooling services",
+    "subtitle": "From a single split unit to a full commercial VRF system — we handle it end to end.",
+    "learnMore": "Learn more",
+    "viewAll": "View all services"
+  },
+  "process": {
+    "eyebrow": "How we work",
+    "title": "A straightforward process, every time",
+    "subtitle": "Four steps, one point of contact, zero surprises."
+  },
+  "projects": {
+    "eyebrow": "Recent work",
+    "title": "Projects that keep their cool",
+    "subtitle": "A sample of homes, offices, and factories we've fitted.",
+    "before": "Before",
+    "after": "After",
+    "viewAll": "View all projects"
+  },
+  "testimonials": {
+    "eyebrow": "Client feedback",
+    "title": "Trusted by homeowners and businesses"
+  },
+  "faq": {
+    "eyebrow": "Good to know",
+    "title": "Frequently asked questions"
+  },
+  "cta": {
+    "title": "Ready for a space that actually stays cool?",
+    "subtitle": "Get a free on-site assessment and a fixed quote — no obligation.",
+    "button": "Book a free visit"
+  },
+  "contact": {
+    "eyebrow": "Get in touch",
+    "title": "Let's talk about your space",
+    "subtitle": "Send us a few details and we'll get back to you within one business day.",
+    "form": {
+      "name": "Full name",
+      "namePlaceholder": "Your name",
+      "email": "Email address",
+      "emailPlaceholder": "you@example.com",
+      "phone": "Phone number",
+      "phonePlaceholder": "+20 1xx xxx xxxx",
+      "service": "Service needed",
+      "message": "Message",
+      "messagePlaceholder": "Tell us about your space and what you need...",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "success": "Thank you! Your message has been sent — we'll be in touch soon.",
+      "error": "Something went wrong. Please try again or contact us by phone."
+    },
+    "info": {
+      "phone": "Phone",
+      "email": "Email",
+      "address": "Address",
+      "hours": "Working hours"
+    }
+  },
+  "footer": {
+    "description": "Licensed HVAC contractor providing installation, maintenance, and consulting for residential and commercial spaces.",
+    "quickLinks": "Quick links",
+    "servicesTitle": "Services",
+    "contactTitle": "Contact",
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "subtitle": "The page you're looking for doesn't exist or has moved.",
+    "cta": "Back to home"
+  },
+  "about": {
+    "eyebrow": "About Frost Air",
+    "title": "Fourteen years of keeping people comfortable",
+    "body1": "Frost Air started in 2011 with a single service van and a simple promise: show up on time, quote honestly, and fix it right the first time.",
+    "body2": "Today our certified technicians handle residential, commercial, and industrial cooling across the region — but the promise hasn't changed.",
+    "valuesTitle": "What guides our work",
+    "values": {
+      "v1title": "Technical precision",
+      "v1body": "Every installation starts with a real load calculation, not guesswork.",
+      "v2title": "Honest pricing",
+      "v2body": "Fixed quotes before we start. No surprise line items on the invoice.",
+      "v3title": "Fast response",
+      "v3body": "Emergency repairs are handled the same day, whenever possible."
+    }
+  },
+  "theme": {
+    "toggle": "Toggle theme"
+  },
+  "language": {
+    "toggle": "Switch language"
+  },
+  "whatsapp": "Chat on WhatsApp"
+}

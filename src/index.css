@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+/* Class-based dark mode toggle (Tailwind v4 is CSS-first, so we opt in explicitly) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* ---- Brand tokens: cool "frost" base + warm "copper" (refrigerant-line) accent ---- */
+  --color-frost-50: #f3fafc;
+  --color-frost-100: #e3f4f9;
+  --color-frost-200: #c3e8f2;
+  --color-frost-300: #93d6e6;
+  --color-frost-400: #6fd6e8;
+  --color-frost-500: #35b4cf;
+  --color-frost-600: #2091ab;
+  --color-frost-700: #1c7488;
+  --color-frost-800: #1c5e6e;
+  --color-frost-900: #1a4e5c;
+
+  --color-copper-50: #fdf5ef;
+  --color-copper-100: #fae6d5;
+  --color-copper-200: #f3c8a4;
+  --color-copper-300: #e8a670;
+  --color-copper-400: #d98a4f;
+  --color-copper-500: #c9743a;
+  --color-copper-600: #a95c2c;
+  --color-copper-700: #874726;
+  --color-copper-800: #6e3a23;
+  --color-copper-900: #5c3120;
+
+  --color-navy-50: #eef2f7;
+  --color-navy-100: #d6dfea;
+  --color-navy-200: #aebdd2;
+  --color-navy-300: #7f93b1;
+  --color-navy-400: #536988;
+  --color-navy-500: #364c68;
+  --color-navy-600: #253953;
+  --color-navy-700: #1a2b41;
+  --color-navy-800: #101c2e;
+  --color-navy-900: #0b1220;
+  --color-navy-950: #070c15;
+
+  --font-display: "Space Grotesk", "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --animate-drift: drift 12s ease-in-out infinite;
+  --animate-pulse-soft: pulse-soft 3s ease-in-out infinite;
+
+  @keyframes drift {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(2%, -3%) scale(1.05); }
+  }
+  @keyframes pulse-soft {
+    0%, 100% { opacity: 0.55; }
+    50% { opacity: 1; }
+  }
+}
+
+html[lang="ar"] body {
+  font-family: var(--font-body);
+}
+html[lang="en"] body {
+  font-family: var(--font-body);
+}
+
+@layer base {
+  * {
+    @apply border-navy-200/60 dark:border-navy-700/60;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-frost-50 text-navy-800 dark:bg-navy-900 dark:text-frost-100 antialiased transition-colors duration-300;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-copper-500;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-mono-display {
+    font-family: var(--font-mono);
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Respect reduced-motion preference globally */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
